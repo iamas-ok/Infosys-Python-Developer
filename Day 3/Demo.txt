@@ -1,0 +1,6 @@
+log created on 2026-12-08 12:09:41.187201
+User loged in - 2026-12-08 12:09:41.187809
+user viewed login page  - 2026-12-08 12:09:41.187818
+user log out - 2026-12-08 12:09:41.187822
+System backup compleatd - 2026-12-08 12:09:41.187824
+User changed password - 2026-12-08 12:09:41.187826
