@@ -1,0 +1,16 @@
+I am from sikar.
+Function Overloading in Python
+Function overloading means defining multiple functions with the same name but different parameters to perform different tasks.
+
+For example:
+- A function that adds two numbers.
+- The same function name that adds three numbers.
+- The same function name that adds two strings.
+1. Does Python support function overloading?
+Unlike C++ and Java, Python does not directly support traditional function overloading.
+
+If you define multiple functions with the same name, the latest definition overrides the previous one.
+my name is ashokmy name is ashokmy name is ashokmy name is ashok
+ my name is ashok
+ my name is ashok
+ my name is ashok
