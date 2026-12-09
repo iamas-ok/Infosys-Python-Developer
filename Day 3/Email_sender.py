@@ -19,8 +19,8 @@ import ssl
 from email.message import EmailMessage
 from getpass import getpass
 
-sender = "dfg@gmail.com"
-receiver = "rtyu.com"
+sender = "sfwg@gmail.com"
+receiver = "wfrwtg@gmail.com"
 password = getpass("Enter your Gmail app password: ")
 
 message = EmailMessage()
